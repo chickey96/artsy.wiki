@@ -1,2 +1,5 @@
 [Backend Routes](https://github.com/chickey96/artsy/wiki/Backend-Routes)
+
 [Database Schema](https://github.com/chickey96/artsy/wiki/Database-Schema)
+
+[Frontend Routes and Components](https://github.com/chickey96/artsy/wiki/Frontend-Routes-and-Components)
