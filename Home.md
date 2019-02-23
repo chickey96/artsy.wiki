@@ -3,3 +3,5 @@
 [Database Schema](https://github.com/chickey96/artsy/wiki/Database-Schema)
 
 [Frontend Routes and Components](https://github.com/chickey96/artsy/wiki/Frontend-Routes-and-Components)
+
+[MVP List](https://github.com/chickey96/artsy/wiki/MVP-List)
