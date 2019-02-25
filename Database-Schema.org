@@ -14,7 +14,7 @@ index on session_token, unique: true
 
 
 
-*artworks*
+*products*
 |column name |data type |details                    |
 |-----------------|---------------|--------------------------------|
 | id              | integer       | not null, primary key          |
@@ -33,21 +33,39 @@ index on title
 
 index on media_type
 
-
-*cart*
+*comments*
 |column name |data type |details                            |
 |-----------------|---------------|----------------------------------------|
-| user_id         | integer       | not null, indexed, foreign key, unique |
-| artwork_id      | integer       | not null, indexed, foreign key         |
+| body            | string        | not null,                              |
+| user_id         | integer       | not null, indexed, foreign key         |
+| product_id      | integer       | not null, indexed, foreign key         |
 | created_at      | datetime      | not null                               |
 | updated_at      | datetime      | not null                               |
 
 user_id references users
 
-artwork_id references artworks
+product_id references products
 
 index on :user_id
 
-index on :artwork_id
+index on :product_id
+
+*cart*
+|column name |data type |details                            |
+|-----------------|---------------|----------------------------------------|
+| user_id         | integer       | not null, indexed, foreign key, unique |
+| product_id      | integer       | not null, indexed, foreign key         |
+| created_at      | datetime      | not null                               |
+| updated_at      | datetime      | not null                               |
+
+user_id references users
+
+product_id references products
+
+index on :user_id
+
+index on :product_id
+
+index on [id, user_id], unique true 
 
 
