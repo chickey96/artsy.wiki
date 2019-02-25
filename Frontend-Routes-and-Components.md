@@ -16,3 +16,4 @@
 **comments**
 * POST /api/products/:product_id/comments - comment on a product
 * DELETE /api/products/:product_id/comments - delete a comment
+* PATCH /api/products/:product_id/comments/:id - edit a comment
