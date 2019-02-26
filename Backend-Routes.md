@@ -1,24 +1,25 @@
-HTML
+# Backend Routes
+## HTML
 * GET / StaticPagesController#root
 
-API Endpoints
+## API Endpoints
 
-**users**
+### **users**
 * POST /api/users - sign up
 * GET /api/users
 
-**session**
+### **session**
 * POST /api/session - log in
 * DELETE /api/session - log out
 
-**products**
+### **products**
 * GET /api/products - returns relevant products (filtered by data/params)
 * GET /api/products/:id - returns a product
 
-**comments**
-* POST /api/products/:product_id/comments - comment on a product
-* DELETE /api/products/:product_id/comments - delete a comment
-* PATCH /api/products/:product_id/comments/:id - edit a comment
+### **comments**
+* POST /api/comments - comment on a product
+* DELETE /api/comments/:id - delete a comment
+* PATCH /api/comments/:id - edit a comment
 
 Note: comments does not include a GET route because we will have these routes render the product show api/products/show.json.jbuilder view
 
