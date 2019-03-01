@@ -2,6 +2,8 @@ Components organized as follows:
 
 * Root
     * App
+        * Modal
+           * SessionForm
         * NavBar
            * Search
         * (main components go here)
@@ -11,7 +13,6 @@ The following routes are defined in App and will render components between NavBa
 
 * /
    * Splash
-      * SessionForm
 * /products
    * ProductIndex
       * ProductIndexItem
