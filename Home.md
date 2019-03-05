@@ -1,11 +1,16 @@
-[Heroku App](https://artsy-00.herokuapp.com/#/)
+Welcome to the Artsy wiki!
 
-[Backend Routes](https://github.com/chickey96/artsy/wiki/Backend-Routes)
+# Artsy
 
-[Database Schema](https://github.com/chickey96/artsy/wiki/Database-Schema)
+[Artsy Live](https://artsy-00.herokuapp.com/#/)
 
-[Frontend Routes and Components](https://github.com/chickey96/artsy/wiki/Frontend-Routes-and-Components)
 
-[MVP List](https://github.com/chickey96/artsy/wiki/MVP-List)
+* [Backend Routes](https://github.com/chickey96/artsy/wiki/Backend-Routes)
 
-[Sample State](https://github.com/chickey96/artsy/wiki/Sample-State)
+* [Database Schema](https://github.com/chickey96/artsy/wiki/Database-Schema)
+
+* [Frontend Routes and Components](https://github.com/chickey96/artsy/wiki/Frontend-Routes-and-Components)
+
+* [MVP List](https://github.com/chickey96/artsy/wiki/MVP-List)
+
+* [Sample State](https://github.com/chickey96/artsy/wiki/Sample-State)
