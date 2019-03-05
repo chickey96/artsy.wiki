@@ -1,4 +1,6 @@
-*users*
+* Database Schema
+
+** users
 |column name |data type |details               |
 |------------------|---------------|---------------------------|
 | id              | integer       | not null, primary key     |
@@ -7,14 +9,10 @@
 | session_token   | string        | not null, indexed, unique |
 | created_at      | datetime      | not null                  |
 | updated_at      | datetime      | not null                  |
++ index on username, unique: true
++ index on session_token, unique: true
 
-index on username, unique: true
-
-index on session_token, unique: true
-
-
-
-*products*
+** products
 |column name |data type |details                    |
 |-----------------|---------------|--------------------------------|
 | id              | integer       | not null, primary key          |
@@ -24,16 +22,12 @@ index on session_token, unique: true
 | media_type      | string        | not null, indexed              |
 | created_at      | datetime      | not null                       |
 | updated_at      | datetime      | not null                       |
++ artist_id references users
++ index on artist_id
++ index on title
++ index on media_type
 
-artist_id references users
-
-index on artist_id
-
-index on title
-
-index on media_type
-
-*comments*
+** comments
 |column name |data type |details                            |
 |-----------------|---------------|----------------------------------------|
 | body            | string        | not null,                              |
@@ -41,31 +35,22 @@ index on media_type
 | product_id      | integer       | not null, indexed, foreign key         |
 | created_at      | datetime      | not null                               |
 | updated_at      | datetime      | not null                               |
++ user_id references users
++ product_id references products
++ index on :user_id
++ index on :product_id
 
-user_id references users
-
-product_id references products
-
-index on :user_id
-
-index on :product_id
-
-*cart*
+** cart
 |column name |data type |details                            |
 |-----------------|---------------|----------------------------------------|
 | user_id         | integer       | not null, indexed, foreign key, unique |
 | product_id      | integer       | not null, indexed, foreign key         |
 | created_at      | datetime      | not null                               |
 | updated_at      | datetime      | not null                               |
++ user_id references users
++ product_id references products
++ index on :user_id
++ index on :product_id
 
-user_id references users
-
-product_id references products
-
-index on :user_id
-
-index on :product_id
-
-index on [id, user_id], unique true 
 
 
