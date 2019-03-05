@@ -1,17 +1,21 @@
+```
 {
   entities: {
      users: {
 	  1: {
 		id: 1,
-		username: “wryn”
+		username: “wryn”,
+                email: "wryn@gmail.com"
 	  },
 	  2: {
 		id: 2,
-		username: “Moira”
+		username: “Moira”,
+                email: "moi_thai@aol.com"
   	  },
 	  3: {
 		id: 3,
-		username: “charlie”
+		username: “charlie”,
+                email: "c_brown@snoopdog.org"
 	  }
 	},
 	products: {
@@ -85,3 +89,4 @@
   },
   session: { currentUserId: 1 }
 }
+```
