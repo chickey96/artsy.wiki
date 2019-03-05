@@ -87,6 +87,8 @@
   errors: {
 	login: [“Login not found”]
   },
-  session: { currentUserId: 1 }
+  session: { 
+        currentUserId: 1 
+  }
 }
 ```
